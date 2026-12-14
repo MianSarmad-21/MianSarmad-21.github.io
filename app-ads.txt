@@ -1,0 +1,4 @@
+# app-ads.txt for Trinity Club (Zombie Rush)
+# Google AdMob
+google.com, pub-5357228737057241, DIRECT, f08c47fec0942fa0
+# Unity LevelPlay / ironSource / Unity Ads: lines from the LevelPlay dashboard go below
